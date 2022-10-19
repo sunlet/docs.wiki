@@ -71,8 +71,8 @@ public class Plugin extends AbstractPlugin {
 
 ```
 
-# 单例服务的定义和使用 @Service@RefService
-使用@BindService定义单例服务，这个单例服务可以通过RefService来引用，也可以通过ServiceFacotry.getService(...) 来获取。
+# 服务的定义和使用 @Service@RefService
+使用@BindService定义一个服务（单例的），这个单例服务可以通过RefService来引用，也可以通过ServiceFacotry.getService(...) 来获取。
 ## 简单使用
 对于以下@BindService定义
 ```
