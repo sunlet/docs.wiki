@@ -1,12 +1,5 @@
-本文是基于Jplugin的高级开发，让您通过扩展开发扩展JPlugin的核心能力。一般情况下你不需要掌握，如果您对JPlugin扩展已经非常熟练，并且感兴趣再来学习。
+本文是基于Jplugin的高级开发，让您通过扩展开发扩展JPlugin的核心能力。一般情况下你不需要掌握，如果您对JPlugin扩展已经非常熟练，再来学习。
        
-# 处理你自定义对象当中的RefXXX的引用关系
-
-   对于Jplugin框架创建的Bean，系统启动时会自动处理RefXXX引用关系，自动为属性赋值。对于开发者自己new出来的对象，默认不会自动为属性赋值。如果希望处理RefXXX标注，执行以下操作：
-
-   PluginEnvirement.getInstance().resolveRefAnnotation(object);
-        
-   注意：在启动阶段，这个调用完毕以后相关Ref不会立即生效，但是后续会自动把值赋好。
 
 # 增加自定义的@RefXXX支持
 
@@ -67,6 +60,15 @@
             ExtensionKernelHelper.addAnnoAttrHandlerExtension(this, 步骤一的类名.class);
             ...
         }
+# 处理你自定义对象当中的RefXXX的引用关系
+
+   对于Jplugin框架创建的Bean，系统启动时会自动处理RefXXX引用关系，自动为属性赋值。对于开发者自己new出来的对象，默认不会自动为属性赋值。如果希望处理RefXXX标注，执行以下操作：
+
+   PluginEnvirement.getInstance().resolveRefAnnotation(object);
+        
+   注意：在启动阶段，这个调用完毕以后相关Ref不会立即生效，但是后续会自动把值赋好。
+
+
 # 增加方法级的标注支持
 
 有时候我们希望在JPlugin扩展实例上增加方法级的标注支持，比如对方法加锁@Lock。 这类需求可以通过Extension拦截器来实现ExtensionInterceptor。
