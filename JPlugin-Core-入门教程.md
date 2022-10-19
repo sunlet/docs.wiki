@@ -1,6 +1,6 @@
 # 学习前提
 
-本教程假定你对Jplugin的开发环境搭建和运行已经有基本掌握，如果没掌握，请参照参照 [环境搭建与快速体验-创建HelloWord工程](%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA%E4%B8%8E%E5%BF%AB%E9%80%9F%E4%BD%93%E9%AA%8C#%E4%BD%93%E9%AA%8C%E4%B8%80%E5%88%9B%E5%BB%BAhelloword%E5%B7%A5%E7%A8%8B)
+本教程假定你对Jplugin的开发环境搭建和运行已经有基本掌握，如果没掌握，请参照参照 [环境搭建与快速体验-创建HelloWord工程](%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA%E4%B8%8E%E5%BF%AB%E9%80%9F%E4%BD%93%E9%AA%8C#%E4%BD%93%E9%AA%8C%E4%B8%80%E5%88%9B%E5%BB%BAhelloword%E5%B7%A5%E7%A8%8B)。学完本教程，你将具备使用Jplugin框架开发jdk应用的能力。
 
 JPlugin相关的核心概念包括三个：插件、扩展点、扩展。这些核心概念导致JPlugin和Spring以及其他传统开发方式的不同，支撑JPlugin特殊的架构优势。这里简单说一下插件的概念，另外两个概念在其他文档说明。
 
