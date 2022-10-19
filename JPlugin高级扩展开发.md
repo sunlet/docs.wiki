@@ -1,3 +1,4 @@
+本文是基于Jplugin的高级开发，让您通过扩展开发扩展JPlugin的核心能力。一般情况下你不需要掌握，如果您对JPlugin扩展已经非常熟练，并且感兴趣再来学习。
        
 # 处理你自定义对象当中的RefXXX的引用关系
 
@@ -66,28 +67,6 @@
             ExtensionKernelHelper.addAnnoAttrHandlerExtension(this, 步骤一的类名.class);
             ...
         }
-
-# 增加扩展的对象Resolver
-    需要对容器管理的对象属性自动赋值，尽量用上面的方法“增加自定义的@RefXXX支持”，这样是最方便性能也最佳方式。特殊情况下，也可以增加一个Resolver，方法是在系统启动过程尽早调用以下方法：
-  
-    PluginEnvirement.getInstance().addObjectResolver(IObjectResolver r);
-
-# 利用JPlugin的两阶段启动和其他系统集成
-
-    和其他容器集成时，JPlugin的启动可以分成两阶段进行：第一阶段准备好所有JPlugin管理的扩展对象；第二阶段进行初始化。
-    比如和Spring集成，启动步骤可以按照如下规划：
-
-    步骤1：启动JPlugin的步骤1
-        
-        PluginEnvirement.getInstance().startup(null,PluginEnvirement.STARTTYPE_FIRST)
-    
-    步骤2：初始化spring beans
-        ......
-        
-    步骤3：启动JPlugin步骤2
-    
-        PluginEnvirement.getInstance().startup(null,PluginEnvirement.STARTTYPE_SECOND)
-
 # 增加方法级的标注支持
 
 有时候我们希望在JPlugin扩展实例上增加方法级的标注支持，比如对方法加锁@Lock。 这类需求可以通过Extension拦截器来实现ExtensionInterceptor。
@@ -122,6 +101,28 @@
               }
             }
         }
+
+# 增加扩展的对象Resolver
+    需要对容器管理的对象属性自动赋值，尽量用上面的方法“增加自定义的@RefXXX支持”，这样是最方便性能也最佳方式。特殊情况下，也可以增加一个Resolver，方法是在系统启动过程尽早调用以下方法：
+  
+    PluginEnvirement.getInstance().addObjectResolver(IObjectResolver r);
+
+# 利用JPlugin的两阶段启动和其他系统集成
+
+    和其他容器集成时，JPlugin的启动可以分成两阶段进行：第一阶段准备好所有JPlugin管理的扩展对象；第二阶段进行初始化。
+    比如和Spring集成，启动步骤可以按照如下规划：
+
+    步骤1：启动JPlugin的步骤1
+        
+        PluginEnvirement.getInstance().startup(null,PluginEnvirement.STARTTYPE_FIRST)
+    
+    步骤2：初始化spring beans
+        ......
+        
+    步骤3：启动JPlugin步骤2
+    
+        PluginEnvirement.getInstance().startup(null,PluginEnvirement.STARTTYPE_SECOND)
+
 
 
 
