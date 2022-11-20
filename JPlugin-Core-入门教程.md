@@ -16,19 +16,19 @@ JPlugin相关的核心概念包括三个：插件、扩展点、扩展。这些�
 JPlugin-core支持的注解包括基础注解、插件式开发注解、拦截器注解、高级注解。
 
 * **基础注解**是开发中常用的注解，包括插件注册、服务开发、配置、日志等，掌握基础注解，就能够按照传统方式完成日常开发需求。基础注解包括：
-  * @PluginAnnotation
-  * @BindService
-  * @RefService
-  * @RefConfig
-  * @RefLogger
+  * @PluginAnnotation——插件标识注解
+  * @BindService——服务定义注解
+  * @RefService——服务引用注解
+  * @RefConfig——配置引用注解
+  * @RefLogger——日志引用注解
 * **插件式开发注解**，这些注解体现JPlugin的核心能力，让开发者开发出易扩展、低耦合的系统。插件开发注解包括：
-  * @BindExtension
-  * @BindExtensionPoint
+  * @BindExtension——定义扩展
+  * @BindExtensionPoint——定义扩展点
 * **拦截器注解**，支持快捷开发针对JPlugin Extension的AOP拦截开发。拦截器注解包括：
-  * @BindExtensionInterceptor
-  * @SetExtensionPriority
+  * @BindExtensionInterceptor——定义拦截器
+  * @SetExtensionPriority——设置扩展的优先级（较少用到）
 * **特殊注解**。用以解决一些特殊需求。特殊注解包括：
-  * @SetExtensionId
+  * @SetExtensionId——设置扩展的ID（较少用到）
 本教程介绍基础注解，其他注解在 插件式设计与开发 另外介绍。
 
 # 插件标识注解@PluginAnnotation
