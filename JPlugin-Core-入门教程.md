@@ -15,26 +15,21 @@ JPlugin相关的核心概念包括三个：插件、扩展点、扩展。这些�
 虽然Jplugin支持用纯编码方式开发，新版本推荐使用注解来使用JPlugin。注解具有低侵入性、便捷等优点。
 JPlugin-core支持的注解包括基础注解、插件式开发注解、拦截器注解、高级注解。
 
-* **基础注解**是开发中常用的注解，包括插件注册、服务开发、配置、日志等，掌握基础注解，就能够按照传统方式完成日常开发需求。
-* **插件式开发注解**，这些注解体现JPlugin的核心能力，让开发者开发出易扩展、低耦合的系统。
-* **拦截器注解**，支持快捷开发针对JPlugin Extension的AOP拦截开发。
-* **特殊注解**。用以解决一些特殊需求。
-本教程介绍基础注解，其他注解在 插件式设计与开发 另外介绍。
-
-* 基础注解
+* **基础注解**是开发中常用的注解，包括插件注册、服务开发、配置、日志等，掌握基础注解，就能够按照传统方式完成日常开发需求。基础注解包括：
   * @PluginAnnotation
   * @BindService
   * @RefService
   * @RefConfig
   * @RefLogger
-* 特殊注解
-  * @SetExtensionId
-* 插件式开发注解
+* **插件式开发注解**，这些注解体现JPlugin的核心能力，让开发者开发出易扩展、低耦合的系统。插件开发注解包括：
   * @BindExtension
   * @BindExtensionPoint
-* 拦截器注解
+* **拦截器注解**，支持快捷开发针对JPlugin Extension的AOP拦截开发。拦截器注解包括：
   * @BindExtensionInterceptor
   * @SetExtensionPriority
+* **特殊注解**。用以解决一些特殊需求。特殊注解包括：
+  * @SetExtensionId
+本教程介绍基础注解，其他注解在 插件式设计与开发 另外介绍。
 
 # 插件标识注解@PluginAnnotation
 我们一般编写一个Plugin.java类，**Plugin.java必须继承AbstractPlugin类,用@PluginAnnotation注解告诉框架这是一个插件类**。类文件Plugin.java是通常的命名，但也不是必须的。
