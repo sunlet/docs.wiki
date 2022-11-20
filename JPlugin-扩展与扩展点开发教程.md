@@ -7,7 +7,7 @@
 ![pic1](https://github.com/sunlet/docs/blob/main/depend1.png)
 
 什么是倒置依赖架构？在倒置依赖架构中，使用关系和依赖关系是相反的。举例来说，如果X模块依赖Y模块，Y模块在编译时依赖X模块。系统根模块A直接或间接使用了其他所有模块，所以根模块谁也不依赖。
-![pic2](https://github.com/sunlet/docs/blob/main/jplugin-extension.png)
+![pic2](https://github.com/sunlet/docs/blob/main/depend2.png)
 
 相对与正向依赖架构，依赖倒置架构有以下好处：
 * 微内核运行，开发过程中系统能尽早可运行
@@ -26,7 +26,7 @@
 	* 扩展方式包括List、Named、Unique三种。List方式表示扩展组成一个列表，经常都要使用，比如在一个事件扩展点注册一系列监听器，所有的监听器都需要触发，就应该是List方式的扩展点。Named方式表示每一个扩展都需要有一个名字，根据名字来使用，比如发信息的接口，每一种发信息的方式需要指定一个名字（比如wx、sms、email），使用的是有经常选择一个来用。Unique方式表示该扩展点对应的扩展只能有一个。
 	* 扩展接口一般是一个Java接口，表示所有扩展需要遵循的接口协议。
 * **扩展**—— 扩展是一个满足扩展点接口协议的实现，并以对应扩展点所要求的方式绑定到扩展点上。扩展的实现一般是一个Java类，如果扩展点指定的扩展方式是Named，则需要指定一个名字，其他方式则无需指定。扩展还有一个概念是优先级，用于处理在多个扩展存在的情况下如何选择，优先级对不同的扩展方式含义不同，这个特殊情况需要，后面专门介绍。
-![pic3](https://github.com/sunlet/docs/blob/main/depend2.png)
+![pic3](https://github.com/sunlet/docs/blob/main/jplugin-extension2.png)
 
 # Demo场景介绍
 
