@@ -29,6 +29,7 @@ JPlugin-core支持的注解包括基础注解、插件式开发注解、拦截�
   * @SetExtensionPriority——设置扩展的优先级（较少用到）
 * **特殊注解**。用以解决一些特殊需求。特殊注解包括：
   * @SetExtensionId——设置扩展的ID（较少用到）
+
 本教程介绍基础注解，其他注解在 插件式设计与开发 另外介绍。
 
 # 插件标识注解@PluginAnnotation
