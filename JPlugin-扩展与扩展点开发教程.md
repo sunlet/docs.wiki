@@ -7,7 +7,7 @@
 ![pic1](https://github.com/sunlet/docs/blob/main/depend1.png)
 
 什么是倒置依赖架构？在倒置依赖架构中，使用关系和依赖关系是相反的。举例来说，如果X模块依赖Y模块，Y模块在编译时依赖X模块。系统根模块A直接或间接使用了其他所有模块，所以根模块谁也不依赖。
-![pic2](https://github.com/sunlet/docs/blob/main/depend2.png)
+![pic2](https://github.com/sunlet/docs/blob/main/jplugin-extension.png)
 
 相对与正向依赖架构，依赖倒置架构有以下好处：
 * 微内核运行，开发过程中系统能尽早可运行
